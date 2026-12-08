@@ -79,13 +79,15 @@ By combining expressive typography, abstract visual elements, structured storyte
 
 The project emphasizes visual identity, user experience, and creative front-end development without relying on frontend frameworks or external UI libraries.
 
-🚀 Getting Started
+## 🚀 Getting Started
 
 Clone the repository:
 
+```bash
 git clone https://github.com/Starvixhub/AURA.git
+```
 
-Open index.html in your browser to explore the experience.
+Open `index.html` in your browser to explore the experience.
 
 The project can also be deployed using GitHub Pages.
 
