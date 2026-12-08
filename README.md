@@ -1,5 +1,8 @@
 
-# AURA
+<p align="center">
+  <img src="Aura About Experience.jpg" alt="AURA - About Experience
+" width="100%">
+</p>
 
 ### About Experience
 
