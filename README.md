@@ -15,7 +15,7 @@ Instead of presenting information as a static profile, the experience uses typog
 ## Screenshot
 
 <p align="center">
-  <img src="starvixhub-github-io-AURA-About-Experience.png
+  <img src="starvixhub-github-io-AURA-About-Experience.png"
 " alt="AURA" width="100%">
 </p>
 
@@ -56,8 +56,10 @@ Every element contributes to a larger narrative, where movement communicates ene
 
 > **An identity isn't defined by what it says. It's revealed by what it creates.**
 
-📁 Project Structure
 
+## 📁 Project Structure
+
+```text
 AURA/
 ├── index.html
 ├── style.css
@@ -65,8 +67,9 @@ AURA/
 ├── LICENSE
 ├── README.md
 └── starvixhub-github-io-AURA.png
+```
 
-🎯 Project Purpose
+## 🎯 Project Purpose
 
 This project explores how an About page can become more than a conventional introduction.
 
