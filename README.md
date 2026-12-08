@@ -41,10 +41,24 @@ The interface is designed around a simple idea:
 
 > **Identity is not only something you read. It is something you experience.**
 
-## Project
+## 📄 License
 
-**Creative Web Experiment / 03**
+This project is licensed under the **MIT License**.
 
-**Design & Developer by Sina Rezaei**
+See [`LICENSE`](https://github.com/Starvixhub/ABYSS-Dark/blob/main/LICENSE) for details.
+
+---
+
+## Design & Development
+
+**StarvixHub** | **StarvixDev**
+
+Designed & Developed by **Sina Rezaei**.
+
+- 🌐 [StarvixDev](https://starvixdev.github.io/)
+- 🚀 [StarvixHub](https://starvixhub.github.io/)
+
+Part of the StarvixHub creative development collection.
 
 © 2026 Sina Rezaei. All rights reserved.
+
