@@ -4,7 +4,7 @@
 " width="100%">
 </p>
 
-### About Experience
+### Aura | About Experience
 
 **An experimental About Experience exploring identity, design, interaction, and digital storytelling.**
 
