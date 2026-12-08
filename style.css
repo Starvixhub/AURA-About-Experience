@@ -511,87 +511,91 @@ body {
 ================================ */
 
 footer {
-    display: flex;
+    min-height: 88px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 24px 6vw;
+    gap: 20px;
+    padding: 22px 6vw;
     background: #03060b;
-    border-top: 1px solid #172031;
-    color: #7e899d;
+    border-top: 1px solid #202c40;
+    color: #8490a5;
     font-size: 9px;
-    letter-spacing: .14em;
+    letter-spacing: normal;
 }
 
-/* Project identity */
+/* PROJECT */
 
-.footer-brand {
+footer .footer-brand {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 14px;
     flex-wrap: wrap;
 }
 
-.footer-brand > span {
-    color: #cbd4e5;
-    font-size: 10px;
+footer .footer-brand > span {
+    color: #dce4f2;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: .12em;
+    letter-spacing: .1em;
 }
 
-.footer-brand small {
-    color: #647086;
-    font-size: 8px;
-    letter-spacing: .13em;
+footer .footer-brand small {
+    color: #657187;
+    font-size: 9px;
+    letter-spacing: .1em;
 }
 
-/* Designer signature */
+/* SIGNATURE */
 
-.signature {
+footer .signature {
     display: flex;
     align-items: center;
-    gap: 9px;
-    color: #748198;
+    justify-content: center;
+    gap: 10px;
+    white-space: nowrap;
 }
 
-.signature span {
-    color: #647086;
-    font-size: 8px;
-    letter-spacing: .12em;
+footer .signature span {
+    color: #77849a;
+    font-size: 9px;
+    letter-spacing: .1em;
 }
 
-.signature strong {
+footer .signature strong {
     color: #e8edf7;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: .14em;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .12em;
 }
 
-/* Starvix links */
+/* STARVIX BRANDS */
 
-.footer-brands {
+footer .footer-brands {
     display: flex;
+    justify-content: flex-end;
     align-items: center;
-    gap: 13px;
+    gap: 12px;
 }
 
-.footer-brands a {
-    color: #8995ad;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: .14em;
-    text-decoration: none;
-    transition: color .3s ease, text-shadow .3s ease;
-}
-
-.footer-brands a:hover {
-    color: #8290ff;
-    text-shadow: 0 0 14px rgba(101, 119, 255, .35);
-}
-
-.footer-divider {
-    color: #6577ff;
+footer .footer-brands a {
+    color: #a5b0c4;
     font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-decoration: none !important;
+    border-bottom: 1px solid transparent;
+    transition: color .3s ease, border-color .3s ease;
+}
+
+footer .footer-brands a:hover {
+    color: #8290ff;
+    border-bottom-color: #6577ff;
+}
+
+footer .footer-divider {
+    color: #6577ff;
+    font-size: 11px;
 }
 
 /* ================================
@@ -724,9 +728,22 @@ footer {
         gap: 16px;
     }
 
+    /* FOOTER TABLET */
+
     footer {
-        flex-wrap: wrap;
-        row-gap: 18px;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 20px;
+    }
+
+    footer .signature {
+        justify-content: flex-end;
+    }
+
+    footer .footer-brands {
+        grid-column: 1 / -1;
+        justify-content: center;
+        padding-top: 12px;
+        border-top: 1px solid #172031;
     }
 }
 
@@ -756,16 +773,25 @@ footer {
         font-size: 40px;
     }
 
+    /* FOOTER MOBILE */
+
     footer {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-        padding: 24px 8vw;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        padding: 26px 8vw;
+        gap: 20px;
     }
 
-    .footer-brand,
-    .signature,
-    .footer-brands {
+    footer .footer-brand,
+    footer .signature {
+        justify-content: center;
         flex-wrap: wrap;
+    }
+
+    footer .footer-brands {
+        grid-column: auto;
+        justify-content: center;
+        width: 100%;
     }
 }
